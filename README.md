@@ -26,7 +26,6 @@ Building on the security detections and automated alerts developed in previous p
 
 This phase connected the Active Directory Attack & Defense and Splunk SIEM projects by integrating live security telemetry into a centralized monitoring environment and developing detection capabilities for common Active Directory attack techniques.
 
-<br />
 
 <h2>Languages and Utilities Used</h2>
 
